@@ -9,7 +9,7 @@
       "title": "Workspace Scaffold, Frozen Contracts & Fixture Corpus",
       "phase": "A",
       "track": "foundation",
-      "status": "pending",
+      "status": "done",
       "depends_on": [],
       "branch": "feat/m1-workspace-and-contracts",
       "model_tier": "planner-executor",
@@ -26,9 +26,9 @@
       ],
       "card": "docs/milestones/M1-workspace-and-contracts.md",
       "verify_cmd": "cargo test --workspace && pnpm -r typecheck",
-      "commit": null,
-      "completed_at": null,
-      "verification_note": null
+      "commit": "1b6374b",
+      "completed_at": "2026-12-23T20:15:00+08:00",
+      "verification_note": "cargo test --workspace (5 obelus-core + 1 obelus-pro passed, 0 warnings), cargo check -p obelus-core --target wasm32-unknown-unknown ok, pnpm -r typecheck ok; wasm-pack 0.15.2 installed."
     },
     {
       "id": "M2",
