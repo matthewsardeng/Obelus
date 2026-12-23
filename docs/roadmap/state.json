@@ -35,7 +35,7 @@
       "title": "Core Diff Engine, DOCX OOXML Diff, Critical Value Radar & WASM Bindings",
       "phase": "A",
       "track": "foundation",
-      "status": "pending",
+      "status": "done",
       "depends_on": ["M1"],
       "branch": "feat/m2-core-diff-and-wasm",
       "model_tier": "planner-executor",
@@ -44,9 +44,9 @@
       ],
       "card": "docs/milestones/M2-core-diff-and-wasm.md",
       "verify_cmd": "cargo test -p obelus-core && cargo check -p obelus-core --target wasm32-unknown-unknown",
-      "commit": null,
-      "completed_at": null,
-      "verification_note": null
+      "commit": "b23c3f9",
+      "completed_at": "2026-12-23T20:53:00+08:00",
+      "verification_note": "cargo test -p obelus-core (24 passed, 0 warnings), --features wasm (24 passed, 0 warnings), wasm32 check default & wasm ok, cargo test --workspace (25 passed), wasm-pack bundler build ok (1.4M, 4 exports verified)."
     },
     {
       "id": "M3",
