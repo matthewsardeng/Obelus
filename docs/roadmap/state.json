@@ -1,0 +1,131 @@
+{
+  "project": "Obelus",
+  "schema_version": 1,
+  "has_ui": true,
+  "storyboard": "docs/storyboard/STORYBOARD.md",
+  "milestones": [
+    {
+      "id": "M1",
+      "title": "Workspace Scaffold, Frozen Contracts & Fixture Corpus",
+      "phase": "A",
+      "track": "foundation",
+      "status": "pending",
+      "depends_on": [],
+      "branch": "feat/m1-workspace-and-contracts",
+      "model_tier": "planner-executor",
+      "files_owned": [
+        "Cargo.toml",
+        "package.json",
+        "pnpm-workspace.yaml",
+        "crates/obelus-core/**",
+        "crates/obelus-pro/Cargo.toml",
+        "crates/obelus-pro/src/lib.rs",
+        "fixtures/**",
+        "apps/web/package.json",
+        "packages/ui/package.json"
+      ],
+      "card": "docs/milestones/M1-workspace-and-contracts.md",
+      "verify_cmd": "cargo test --workspace && pnpm -r typecheck",
+      "commit": null,
+      "completed_at": null,
+      "verification_note": null
+    },
+    {
+      "id": "M2",
+      "title": "Core Diff Engine, DOCX OOXML Diff, Critical Value Radar & WASM Bindings",
+      "phase": "A",
+      "track": "foundation",
+      "status": "pending",
+      "depends_on": ["M1"],
+      "branch": "feat/m2-core-diff-and-wasm",
+      "model_tier": "planner-executor",
+      "files_owned": [
+        "crates/obelus-core/**"
+      ],
+      "card": "docs/milestones/M2-core-diff-and-wasm.md",
+      "verify_cmd": "cargo test -p obelus-core && cargo check -p obelus-core --target wasm32-unknown-unknown",
+      "commit": null,
+      "completed_at": null,
+      "verification_note": null
+    },
+    {
+      "id": "M3",
+      "title": "Pro Scan-vs-Digital Deskew, Tesseract OCR Alignment, Signature Detector & A4 Dossier PDF",
+      "phase": "B",
+      "track": "pro-engine",
+      "status": "pending",
+      "depends_on": ["M2"],
+      "branch": "feat/m3-pro-scan-ocr-and-dossier",
+      "model_tier": "planner-executor",
+      "files_owned": [
+        "crates/obelus-pro/**"
+      ],
+      "card": "docs/milestones/M3-pro-scan-ocr-and-dossier.md",
+      "verify_cmd": "cargo test -p obelus-pro",
+      "commit": null,
+      "completed_at": null,
+      "verification_note": null
+    },
+    {
+      "id": "M4",
+      "title": "Airy Studio + Obsidian UI Shell, pdfjs-dist Viewer, Curtain, Radar & Web WASM App",
+      "phase": "B",
+      "track": "ui-web",
+      "status": "pending",
+      "depends_on": ["M2"],
+      "branch": "feat/m4-airy-studio-ui-and-web",
+      "model_tier": "visual-fast",
+      "files_owned": [
+        "packages/ui/**",
+        "apps/web/**"
+      ],
+      "card": "docs/milestones/M4-airy-studio-ui-and-web.md",
+      "verify_cmd": "pnpm --filter @obelus/ui --filter @obelus/web run typecheck && pnpm --filter @obelus/web run build",
+      "commit": null,
+      "completed_at": null,
+      "verification_note": null
+    },
+    {
+      "id": "M5",
+      "title": "Tauri v2 Desktop Pro Integration, Native IPC & Full-Story Verification",
+      "phase": "C",
+      "track": "integration",
+      "status": "pending",
+      "depends_on": ["M3", "M4"],
+      "branch": "feat/m5-desktop-tauri-integration",
+      "model_tier": "planner-executor",
+      "files_owned": [
+        "apps/desktop/**",
+        "packages/ui/src/bridge/**",
+        "scripts/verify-obelus.mjs"
+      ],
+      "card": "docs/milestones/M5-desktop-tauri-integration.md",
+      "verify_cmd": "cargo test --workspace && pnpm -r typecheck && node scripts/verify-obelus.mjs",
+      "commit": null,
+      "completed_at": null,
+      "verification_note": null
+    },
+    {
+      "id": "M6",
+      "title": "Packaging CI, Security/Deslop Audit, Launch README & v1.0.0 Release Prep",
+      "phase": "C",
+      "track": "release",
+      "status": "pending",
+      "depends_on": ["M5"],
+      "branch": "feat/m6-packaging-readme-release",
+      "model_tier": "visual-fast",
+      "files_owned": [
+        ".github/workflows/**",
+        "README.md",
+        "CHANGELOG.md",
+        "docs/OPEN_CORE.md",
+        "assets/readme/**"
+      ],
+      "card": "docs/milestones/M6-packaging-readme-release.md",
+      "verify_cmd": "cargo test --workspace && pnpm -r build",
+      "commit": null,
+      "completed_at": null,
+      "verification_note": null
+    }
+  ]
+}

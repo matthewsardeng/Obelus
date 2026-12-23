@@ -1,0 +1,32 @@
+# Rust & WASM
+/target
+**/*.rs.bk
+pkg/
+*.wasm
+
+# Node / pnpm / Vite
+node_modules/
+dist/
+.vite/
+.turbo/
+coverage/
+
+# Tauri
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# OS / Editor / Scratch
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.playwright-cli/
+scratch/
