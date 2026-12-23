@@ -1,5 +1,13 @@
 //! Native commercial Pro engine crate consuming frozen `obelus-core` contracts.
 
+pub mod deskew;
+pub mod dossier;
+pub mod error;
+pub mod image;
+pub mod ocr;
+pub mod pipeline;
+pub mod signature;
+
 pub use obelus_core::contracts::{
     AuditDossierInput, CriticalFinding, DiffReport, FindingKind, ProofCrop, SCHEMA_VERSION,
 };
