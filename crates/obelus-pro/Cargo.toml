@@ -1,0 +1,10 @@
+[package]
+name = "obelus-pro"
+version.workspace = true
+edition.workspace = true
+publish = false
+license = "LicenseRef-Obelus-Commercial"
+description = "Native commercial Pro engine boundary for Obelus (scan deskew, OCR alignment, signature detection, A4 audit dossier)."
+
+[dependencies]
+obelus-core = { path = "../obelus-core" }

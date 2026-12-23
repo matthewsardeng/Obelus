@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/obelus-core",
+    "crates/obelus-pro",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
