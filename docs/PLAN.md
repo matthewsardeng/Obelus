@@ -64,7 +64,7 @@ All crates and UI bridge layers share deterministic `serde`-serializable types d
 | :-: | :--- | :---: | :--- | :--- | :--- | :--- |
 | [x] | `M1` | A | `foundation` | Workspace Scaffold, Frozen Contracts & Fixture Corpus | `planner-executor` | - |
 | [x] | `M2` | A | `foundation` | Core Diff Engine, DOCX OOXML Diff, Critical Value Radar & WASM Bindings | `planner-executor` | `M1` |
-| [ ] | `M3` | B | `pro-engine` | Pro Scan-vs-Digital Deskew, Tesseract OCR Alignment, Signature Detector & A4 Dossier PDF | `planner-executor` | `M2` |
+| [x] | `M3` | B | `pro-engine` | Pro Scan-vs-Digital Deskew, Tesseract OCR Alignment, Signature Detector & A4 Dossier PDF | `planner-executor` | `M2` |
 | [ ] | `M4` | B | `ui-web` | Airy Studio + Obsidian UI Shell, `pdfjs-dist` Viewer, Curtain, Radar & Web WASM App | `visual-fast` | `M2` |
 | [ ] | `M5` | C | `integration` | Tauri v2 Desktop Pro Integration, Native IPC & Full-Story Verification | `planner-executor` | `M3`, `M4` |
 | [ ] | `M6` | C | `release` | Packaging CI, Security/Deslop Audit, Launch README & `v1.0.0` Release Prep | `visual-fast` | `M5` |

@@ -53,7 +53,7 @@
       "title": "Pro Scan-vs-Digital Deskew, Tesseract OCR Alignment, Signature Detector & A4 Dossier PDF",
       "phase": "B",
       "track": "pro-engine",
-      "status": "pending",
+      "status": "done",
       "depends_on": ["M2"],
       "branch": "feat/m3-pro-scan-ocr-and-dossier",
       "model_tier": "planner-executor",
@@ -62,9 +62,9 @@
       ],
       "card": "docs/milestones/M3-pro-scan-ocr-and-dossier.md",
       "verify_cmd": "cargo test -p obelus-pro",
-      "commit": null,
-      "completed_at": null,
-      "verification_note": null
+      "commit": "75422dd",
+      "completed_at": "2026-12-23T21:08:30+08:00",
+      "verification_note": "cargo test -p obelus-pro (15 passed, 0 warnings; OCR both pages 2.44s), cargo test --workspace (39 passed, 0 warnings), cargo check -p obelus-core --target wasm32-unknown-unknown ok."
     },
     {
       "id": "M4",
