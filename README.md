@@ -17,10 +17,7 @@
 
 ## Preview
 
-<p align="center">
-  <img src="./docs/storyboard/01-side-by-side-stage.png" width="49%" alt="Obelus Side-by-Side light mode comparing a digital contract with a scanned return" />
-  <img src="./docs/storyboard/04-obsidian-dark-docx.png" width="49%" alt="Obelus Obsidian dark mode showing pure-Rust DOCX structural changes" />
-</p>
+https://github.com/user-attachments/assets/0998852f-8eaa-444d-942c-f47a29e1e9ee
 
 ## What Obelus does
 
