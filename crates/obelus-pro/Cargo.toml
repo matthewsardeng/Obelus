@@ -8,3 +8,6 @@ description = "Native commercial Pro engine boundary for Obelus (scan deskew, OC
 
 [dependencies]
 obelus-core = { path = "../obelus-core" }
+png = "0.17"
+tempfile = "3"
+thiserror = "2"
