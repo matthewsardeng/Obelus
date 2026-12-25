@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/banner-light.svg" />
-    <img src="./assets/readme/banner-light.svg" width="100%" alt="Obelus: Catch every silent edit, entirely offline" />
-  </picture>
+  <img src="./assets/readme/banner-light.svg" width="100%" alt="Obelus: Catch every silent edit, entirely offline" />
 </p>
 
 <p align="center">
