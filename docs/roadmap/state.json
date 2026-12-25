@@ -110,7 +110,7 @@
       "title": "Packaging CI, Security/Deslop Audit, Launch README & v1.0.0 Release Prep",
       "phase": "C",
       "track": "release",
-      "status": "pending",
+      "status": "done",
       "depends_on": ["M5"],
       "branch": "feat/m6-packaging-readme-release",
       "model_tier": "visual-fast",
@@ -123,9 +123,9 @@
       ],
       "card": "docs/milestones/M6-packaging-readme-release.md",
       "verify_cmd": "cargo test --workspace && pnpm -r build",
-      "commit": null,
-      "completed_at": null,
-      "verification_note": null
+      "commit": "ad5c6a5",
+      "completed_at": "2026-12-25T11:02:30+08:00",
+      "verification_note": "YAML OK (ci.yml, release.yml), banner render-banner.mjs audit clean + PNGs inspected, check-prose.py PASS (0 warnings), cargo test --workspace (39 passed), pnpm -r build ok."
     }
   ]
 }
