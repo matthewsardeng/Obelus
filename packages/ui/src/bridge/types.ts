@@ -57,3 +57,10 @@ export interface ObelusBridge {
   diffRasterRgba(page: number, frameA: RasterInput, frameB: RasterInput): Promise<PageDelta>;
   exportAuditDossier(input: AuditDossierInput): Promise<DossierExportArtifact>;
 }
+
+export {
+  createTauriBridge,
+  isTauriRuntime,
+  type TauriInvokeFn,
+  type TauriObelusBridge,
+} from './tauriBridge';
