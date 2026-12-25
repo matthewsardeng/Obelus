@@ -90,7 +90,7 @@
       "title": "Tauri v2 Desktop Pro Integration, Native IPC & Full-Story Verification",
       "phase": "C",
       "track": "integration",
-      "status": "pending",
+      "status": "done",
       "depends_on": ["M3", "M4"],
       "branch": "feat/m5-desktop-tauri-integration",
       "model_tier": "planner-executor",
@@ -101,9 +101,9 @@
       ],
       "card": "docs/milestones/M5-desktop-tauri-integration.md",
       "verify_cmd": "cargo test --workspace && pnpm -r typecheck && node scripts/verify-obelus.mjs",
-      "commit": null,
-      "completed_at": null,
-      "verification_note": null
+      "commit": "d505434",
+      "completed_at": "2026-12-25T10:56:00+08:00",
+      "verification_note": "cargo test --workspace (39 passed), cargo test apps/desktop/src-tauri (2 passed, 0 warnings), pnpm -r typecheck ok, vitest 8/8 passed, web+desktop builds ok, node scripts/verify-obelus.mjs PASS (0 errors, 0 external requests, 0px align, least-privilege Tauri CSP+caps)."
     },
     {
       "id": "M6",
