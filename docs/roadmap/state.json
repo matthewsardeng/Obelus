@@ -71,7 +71,7 @@
       "title": "Airy Studio + Obsidian UI Shell, pdfjs-dist Viewer, Curtain, Radar & Web WASM App",
       "phase": "B",
       "track": "ui-web",
-      "status": "pending",
+      "status": "done",
       "depends_on": ["M2"],
       "branch": "feat/m4-airy-studio-ui-and-web",
       "model_tier": "visual-fast",
@@ -81,9 +81,9 @@
       ],
       "card": "docs/milestones/M4-airy-studio-ui-and-web.md",
       "verify_cmd": "pnpm --filter @obelus/ui --filter @obelus/web run typecheck && pnpm --filter @obelus/web run build",
-      "commit": null,
-      "completed_at": null,
-      "verification_note": null
+      "commit": "d86c96d",
+      "completed_at": "2026-12-25T10:47:00+08:00",
+      "verification_note": "vitest 6/6 passed, pnpm typecheck ok, web+WASM build ok (1.45M wasm + bundled pdf.worker + @fontsource), headless Brave 1280x800 & 360x740 light/dark: 0 console/page errors, 0 external requests, 0px overflow, 0px header optical delta."
     },
     {
       "id": "M5",
