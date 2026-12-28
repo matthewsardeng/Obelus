@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/banner.png" width="100%" alt="Obelus: Catch every silent edit, entirely offline" />
+  <img src="./assets/readme/banner.png" width="100%" alt="Obelus: Spot every file edit, entirely offline" />
 </p>
 
 <p align="center">
@@ -9,19 +9,19 @@
   <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-595854?style=flat&logo=keepachangelog&logoColor=white" alt="Changelog" /></a>
 </p>
 
-> **Local-First & Private:** Obelus compares original contracts, PDFs, images, and Word (`.docx`) files directly on your device with zero cloud uploads. Sensitive agreements never leave your machine.
+> **Local-First & Private:** Obelus compares two versions of a PDF, Word (`.docx`) file, image, or scan directly on your device so you can spot every edit fast with zero cloud uploads. Your files never leave your machine.
 
 ## Preview
 
-https://github.com/user-attachments/assets/0998852f-8eaa-444d-942c-f47a29e1e9ee
+https://github.com/user-attachments/assets/541989b5-360c-4fbb-8e07-bee292a64776
 
 ## What Obelus does
 
-- **Spots money, date, and obligation flips fast:** Flags changed amounts (`$`, `€`, `£`, `₱`, ISO codes), payment terms, dates, percentages, and negation reversals (`shall retain` to `shall not retain`) in the Critical Value Radar.
+- **Spots every edit in seconds:** Highlights changed numbers, currencies (`$`, `€`, `£`, `₱`, ISO codes), dates, delivery windows, and wording reversals (`required` to `not required`) in one clear view.
 - **Compares pages visually:** Switch between **Side-by-Side**, **Curtain** (drag or keyboard split line), and **Heatmap** (pixel-level removed and added ink overlay).
 - **Reads Word files without LibreOffice:** Parses `.docx` OOXML sections, nested tables, headers, footers, author changes, and unresolved tracked changes directly in Rust.
-- **Verifies scanned returns (Desktop Pro):** Straightens tilted scans, evens out page shadows, runs local Tesseract OCR alignment, and flags added handwritten signatures and wet-ink stamps.
-- **Exports tamper-evident audit reports:** Generates printable A4 reports containing critical deltas, proof crops, and full SHA-256 input digests.
+- **Checks scanned copies (Desktop Pro):** Straightens tilted scans, evens out page shadows, runs local Tesseract OCR alignment, and flags added ink marks, handwritten signatures, and stamps.
+- **Exports clear, verifiable change reports:** Generates printable A4 summaries containing flagged edits, proof crops, and full SHA-256 digests for both files.
 
 ## Download and install
 
