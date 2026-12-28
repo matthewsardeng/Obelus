@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/banner-light.svg" width="100%" alt="Obelus: Catch every silent edit, entirely offline" />
+  <img src="./assets/readme/banner.png" width="100%" alt="Obelus: Catch every silent edit, entirely offline" />
 </p>
 
 <p align="center">
