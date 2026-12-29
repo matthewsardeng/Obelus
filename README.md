@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/matthewsardeng/Obelus/releases">Releases</a> &nbsp;&middot;&nbsp;
-  <a href="./docs/OPEN_CORE.md">Open-core boundary</a> &nbsp;&middot;&nbsp;
-  <a href="./docs/PLAN.md">Architecture</a> &nbsp;&middot;&nbsp;
-  <a href="./CHANGELOG.md">Changelog</a>
+  <a href="https://github.com/matthewsardeng/Obelus/releases"><img src="https://img.shields.io/badge/Releases-0B7A6E?style=flat&logo=github&logoColor=white" alt="Releases" /></a>
+  <a href="./docs/OPEN_CORE.md"><img src="https://img.shields.io/badge/Open--Core%20Boundary-161616?style=flat&logo=opensourceinitiative&logoColor=white" alt="Open-Core Boundary" /></a>
+  <a href="./docs/PLAN.md"><img src="https://img.shields.io/badge/Architecture-262626?style=flat&logo=readthedocs&logoColor=white" alt="Architecture" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-595854?style=flat&logo=keepachangelog&logoColor=white" alt="Changelog" /></a>
 </p>
 
 > **Local-first and private:** Obelus compares two versions of a PDF, Word (`.docx`) file, image, or scan directly on your device with zero cloud uploads.
@@ -27,20 +27,54 @@ https://github.com/user-attachments/assets/3024b41d-169d-42e8-833b-77e1b80652c4
 
 Download the latest desktop installer (`v1.0.1`) from [GitHub Releases](https://github.com/matthewsardeng/Obelus/releases):
 
-| Platform | Packages |
-| :--- | :--- |
-| **Windows (x64)** | `.msi` or `-setup.exe` |
-| **macOS (Apple Silicon)** | `.dmg` (`.app.tar.gz` archive also available) |
-| **Linux (x86_64)** | `.deb`, `.AppImage`, or `.rpm` |
+<table>
+  <thead>
+    <tr>
+      <th width="280" align="left">Platform</th>
+      <th width="980" align="left">Packages</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Windows (x64)</strong></td>
+      <td><code>.msi</code> or <code>-setup.exe</code></td>
+    </tr>
+    <tr>
+      <td><strong>macOS (Apple Silicon)</strong></td>
+      <td><code>.dmg</code> (<code>.app.tar.gz</code> archive also available)</td>
+    </tr>
+    <tr>
+      <td><strong>Linux (x86_64)</strong></td>
+      <td><code>.deb</code>, <code>.AppImage</code>, or <code>.rpm</code></td>
+    </tr>
+  </tbody>
+</table>
 
 Check each download against its SHA-256 digest on the release page before installing.
 
 ## Open core and Desktop Pro
 
-| Edition | License | Scope |
-| :--- | :--- | :--- |
-| **Open Core** (`obelus-core`, `apps/web`) | `MIT OR Apache-2.0` | Zero-upload Web WASM app, PDF/image/DOCX diff, heatmap, Critical Value Radar, HTML A4 report |
-| **Desktop Pro** (`obelus-pro`, `apps/desktop`) | Commercial | Native Tauri v2 app, scan deskew, local Tesseract OCR alignment, signature/stamp detection, native PDF A4 dossier |
+<table>
+  <thead>
+    <tr>
+      <th width="320" align="left">Edition</th>
+      <th width="220" align="left">License</th>
+      <th width="720" align="left">Scope</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Open Core</strong> (<code>obelus-core</code>, <code>apps/web</code>)</td>
+      <td><code>MIT OR Apache-2.0</code></td>
+      <td>Zero-upload Web WASM app, PDF/image/DOCX diff, heatmap, Critical Value Radar, HTML A4 report</td>
+    </tr>
+    <tr>
+      <td><strong>Desktop Pro</strong> (<code>obelus-pro</code>, <code>apps/desktop</code>)</td>
+      <td>Commercial</td>
+      <td>Native Tauri v2 app, scan deskew, local Tesseract OCR alignment, signature/stamp detection, native PDF A4 dossier</td>
+    </tr>
+  </tbody>
+</table>
 
 See [docs/OPEN_CORE.md](./docs/OPEN_CORE.md) for full license boundaries and security rules.
 
