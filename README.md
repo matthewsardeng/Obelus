@@ -13,7 +13,7 @@
 
 ## Preview
 
-https://github.com/user-attachments/assets/541989b5-360c-4fbb-8e07-bee292a64776
+https://github.com/user-attachments/assets/3024b41d-169d-42e8-833b-77e1b80652c4
 
 ## What Obelus does
 
